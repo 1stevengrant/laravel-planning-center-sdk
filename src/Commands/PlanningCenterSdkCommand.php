@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace Stevengrant\PlanningCenterSdk\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class PlanningCenterSdkCommand extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'planning-center-sdk';
 
     public $description = 'My command';
 

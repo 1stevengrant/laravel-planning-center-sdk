@@ -1,17 +1,17 @@
 {
-    "name": ":vendor_slug/:package_slug",
-    "description": ":package_description",
+    "name": "1stevengrant/laravel-planning-center-sdk",
+    "description": "A Laravel SDK for the Planning Center API built with Saloon",
     "keywords": [
-        ":vendor_name",
+        "Steven Grant",
         "laravel",
-        ":package_slug"
+        "laravel-planning-center-sdk"
     ],
-    "homepage": "https://github.com/:vendor_slug/:package_slug",
+    "homepage": "https://github.com/1stevengrant/laravel-planning-center-sdk",
     "license": "MIT",
     "authors": [
         {
-            "name": ":author_name",
-            "email": "author@domain.com",
+            "name": "Steven Grant",
+            "email": "steven@ghijk.nz",
             "role": "Developer"
         }
     ],
@@ -35,13 +35,13 @@
     },
     "autoload": {
         "psr-4": {
-            "VendorName\\Skeleton\\": "src/",
-            "VendorName\\Skeleton\\Database\\Factories\\": "database/factories/"
+            "Stevengrant\\PlanningCenterSdk\\": "src/",
+            "Stevengrant\\PlanningCenterSdk\\Database\\Factories\\": "database/factories/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "VendorName\\Skeleton\\Tests\\": "tests/",
+            "Stevengrant\\PlanningCenterSdk\\Tests\\": "tests/",
             "Workbench\\App\\": "workbench/app/"
         }
     },
@@ -63,10 +63,10 @@
     "extra": {
         "laravel": {
             "providers": [
-                "VendorName\\Skeleton\\SkeletonServiceProvider"
+                "Stevengrant\\PlanningCenterSdk\\PlanningCenterSdkServiceProvider"
             ],
             "aliases": {
-                "Skeleton": "VendorName\\Skeleton\\Facades\\Skeleton"
+                "PlanningCenterSdk": "Stevengrant\\PlanningCenterSdk\\Facades\\PlanningCenterSdk"
             }
         }
     },
